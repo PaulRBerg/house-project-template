@@ -41,7 +41,7 @@ describe("AppSelect", () => {
 
     await user.click(trigger);
 
-    expect(screen.getByRole("listbox")).toBeInTheDocument();
+    expect(await screen.findByRole("listbox")).toBeInTheDocument();
     const option = screen.getByRole("option", { name: "Bunuri mobile" });
     expect(option).toHaveAttribute("aria-selected", "false");
     await user.click(option);
@@ -58,7 +58,7 @@ describe("AppSelect", () => {
 
     await user.keyboard("{ArrowDown}");
 
-    expect(screen.getByRole("listbox")).toBeInTheDocument();
+    expect(await screen.findByRole("listbox")).toBeInTheDocument();
     expect(screen.getAllByRole("option")).toHaveLength(options.length);
     await user.keyboard("bunuri{Enter}");
 
