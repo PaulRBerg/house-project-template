@@ -16,7 +16,7 @@ export default {
         extends: true,
         test: {
           name: "node",
-          include: ["src/**/*.test.ts", "scripts/**/*.test.ts"],
+          include: ["src/**/*.test.ts"],
         },
       },
       {
